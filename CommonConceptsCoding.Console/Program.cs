@@ -236,17 +236,32 @@ Console.WriteLine("Common Concepts for Coding");
 
 #region 04BinarySearch-03KokoEatingBananas [Medium]
 
-Console.WriteLine("Koko Eating Bananas?");
-int[] bananaPiles1 = [30, 11, 23, 4, 20];
-Console.WriteLine(
-    $"[{string.Join(",", bananaPiles1)}], h = 5" +
-    $" -> {KokoEatingBananas.GetMinEatingSpeed(bananaPiles1, 5)}");
+//Console.WriteLine("Koko Eating Bananas?");
+//int[] bananaPiles1 = [30, 11, 23, 4, 20];
+//Console.WriteLine(
+//    $"[{string.Join(",", bananaPiles1)}], h = 5" +
+//    $" -> {KokoEatingBananas.GetMinEatingSpeed(bananaPiles1, 5)}");
 
-int[] bananaPiles2 = [2, 10];
-Console.WriteLine(
-    $"[{string.Join(",", bananaPiles2)}], h = 3" +
-    $" -> {KokoEatingBananas.GetMinEatingSpeed(bananaPiles2, 3)}");
+//int[] bananaPiles2 = [2, 10];
+//Console.WriteLine(
+//    $"[{string.Join(",", bananaPiles2)}], h = 3" +
+//    $" -> {KokoEatingBananas.GetMinEatingSpeed(bananaPiles2, 3)}");
 
 #endregion 04BinarySearch-03KokoEatingBananas [Medium]
+
+#region 04BinarySearch-04FindMinInRotatedSortedArray [Medium]
+
+Console.WriteLine("Find Minimum in Rotated Sorted Array?");
+int[] rotatedNums1 = [4, 5, 6, 0, 1, 2, 3];
+Console.WriteLine(
+    $"[{string.Join(",", rotatedNums1)}]" +
+    $" -> {FindMinInRotatedSortedArray.FindMin(rotatedNums1)}");
+
+int[] rotatedNums2 = [4, 5, 0, 1, 2, 3];
+Console.WriteLine(
+    $"[{string.Join(",", rotatedNums2)}]" +
+    $" -> {FindMinInRotatedSortedArray.FindMin(rotatedNums2)}");
+
+#endregion 04BinarySearch-04FindMinInRotatedSortedArray [Medium]
 
 Console.ReadLine();
