@@ -251,17 +251,32 @@ Console.WriteLine("Common Concepts for Coding");
 
 #region 04BinarySearch-04FindMinInRotatedSortedArray [Medium]
 
-Console.WriteLine("Find Minimum in Rotated Sorted Array?");
-int[] rotatedNums1 = [4, 5, 6, 0, 1, 2, 3];
-Console.WriteLine(
-    $"[{string.Join(",", rotatedNums1)}]" +
-    $" -> {FindMinInRotatedSortedArray.FindMin(rotatedNums1)}");
+//Console.WriteLine("Find Minimum in Rotated Sorted Array?");
+//int[] rotatedNums1 = [4, 5, 6, 0, 1, 2, 3];
+//Console.WriteLine(
+//    $"[{string.Join(",", rotatedNums1)}]" +
+//    $" -> {FindMinInRotatedSortedArray.FindMin(rotatedNums1)}");
 
-int[] rotatedNums2 = [4, 5, 0, 1, 2, 3];
-Console.WriteLine(
-    $"[{string.Join(",", rotatedNums2)}]" +
-    $" -> {FindMinInRotatedSortedArray.FindMin(rotatedNums2)}");
+//int[] rotatedNums2 = [4, 5, 0, 1, 2, 3];
+//Console.WriteLine(
+//    $"[{string.Join(",", rotatedNums2)}]" +
+//    $" -> {FindMinInRotatedSortedArray.FindMin(rotatedNums2)}");
 
 #endregion 04BinarySearch-04FindMinInRotatedSortedArray [Medium]
+
+#region 05SlidingWindow-01BestTimeToBuyAndSellStock [Easy]
+
+Console.WriteLine("Best Time to Buy and Sell Stock?");
+int[] stockPrices1 = [10, 1, 5, 6, 7, 1];
+Console.WriteLine(
+    $"[{string.Join(",", stockPrices1)}]" +
+    $" -> {BestTimeToBuyAndSellStock.MaxProfit(stockPrices1)}");
+
+int[] stockPrices2 = [10, 8, 7, 5, 2];
+Console.WriteLine(
+    $"[{string.Join(",", stockPrices2)}]" +
+    $" -> {BestTimeToBuyAndSellStock.MaxProfit(stockPrices2)}");
+
+#endregion 05SlidingWindow-01BestTimeToBuyAndSellStock [Easy]
 
 Console.ReadLine();
