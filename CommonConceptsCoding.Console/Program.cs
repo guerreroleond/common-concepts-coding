@@ -266,17 +266,30 @@ Console.WriteLine("Common Concepts for Coding");
 
 #region 05SlidingWindow-01BestTimeToBuyAndSellStock [Easy]
 
-Console.WriteLine("Best Time to Buy and Sell Stock?");
-int[] stockPrices1 = [10, 1, 5, 6, 7, 1];
-Console.WriteLine(
-    $"[{string.Join(",", stockPrices1)}]" +
-    $" -> {BestTimeToBuyAndSellStock.MaxProfit(stockPrices1)}");
-
-int[] stockPrices2 = [10, 8, 7, 5, 2];
-Console.WriteLine(
-    $"[{string.Join(",", stockPrices2)}]" +
-    $" -> {BestTimeToBuyAndSellStock.MaxProfit(stockPrices2)}");
+//Console.WriteLine("Best Time to Buy and Sell Stock?");
+//int[] stockPrices1 = [10, 1, 5, 6, 7, 1];
+//Console.WriteLine(
+//    $"[{string.Join(",", stockPrices1)}]" +
+//    $" -> {BestTimeToBuyAndSellStock.MaxProfit(stockPrices1)}");
+//
+//int[] stockPrices2 = [10, 8, 7, 5, 2];
+//Console.WriteLine(
+//    $"[{string.Join(",", stockPrices2)}]" +
+//    $" -> {BestTimeToBuyAndSellStock.MaxProfit(stockPrices2)}");
 
 #endregion 05SlidingWindow-01BestTimeToBuyAndSellStock [Easy]
+
+#region 05SlidingWindow-02LongestSubstringWithoutRepeatingCharacters [Medium]
+
+Console.WriteLine("Longest Substring Without Repeating Characters?");
+string substring1 = "abcabcbk";
+Console.WriteLine(
+    $"{substring1} -> {LongestSubstrWithoutRepChars.LengthOfLongestSubstring(substring1)}");
+
+string substring2 = "bbbbb";
+Console.WriteLine(
+    $"{substring2} -> {LongestSubstrWithoutRepChars.LengthOfLongestSubstring(substring2)}");
+
+#endregion 05SlidingWindow-02LongestSubstringWithoutRepeatingCharacters [Medium]
 
 Console.ReadLine();
