@@ -281,15 +281,28 @@ Console.WriteLine("Common Concepts for Coding");
 
 #region 05SlidingWindow-02LongestSubstringWithoutRepeatingCharacters [Medium]
 
-Console.WriteLine("Longest Substring Without Repeating Characters?");
-string substring1 = "abcabcbk";
-Console.WriteLine(
-    $"{substring1} -> {LongestSubstrWithoutRepChars.LengthOfLongestSubstring(substring1)}");
-
-string substring2 = "bbbbb";
-Console.WriteLine(
-    $"{substring2} -> {LongestSubstrWithoutRepChars.LengthOfLongestSubstring(substring2)}");
+//Console.WriteLine("Longest Substring Without Repeating Characters?");
+//string substring1 = "abcabcbk";
+//Console.WriteLine(
+//    $"{substring1} -> {LongestSubstrWithoutRepChars.LengthOfLongestSubstring(substring1)}");
+//
+//string substring2 = "bbbbb";
+//Console.WriteLine(
+//    $"{substring2} -> {LongestSubstrWithoutRepChars.LengthOfLongestSubstring(substring2)}");
 
 #endregion 05SlidingWindow-02LongestSubstringWithoutRepeatingCharacters [Medium]
+
+#region 05SlidingWindow-03LongestRepeatingCharacterReplacement [Medium]
+
+ Console.WriteLine("Longest Repeating Character Replacement?");
+string replacementInput1 = "ABAB";
+Console.WriteLine(
+    $"{replacementInput1}, k = 2 -> {LongestRepeatingCharacterReplacement.CharacterReplacement(replacementInput1, 2)}");
+
+string replacementInput2 = "AABABBA";
+Console.WriteLine(
+    $"{replacementInput2}, k = 1 -> {LongestRepeatingCharacterReplacement.CharacterReplacement(replacementInput2, 1)}");
+
+#endregion 05SlidingWindow-03LongestRepeatingCharacterReplacement [Medium]
 
 Console.ReadLine();
