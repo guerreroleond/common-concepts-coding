@@ -294,15 +294,30 @@ Console.WriteLine("Common Concepts for Coding");
 
 #region 05SlidingWindow-03LongestRepeatingCharacterReplacement [Medium]
 
- Console.WriteLine("Longest Repeating Character Replacement?");
-string replacementInput1 = "ABAB";
-Console.WriteLine(
-    $"{replacementInput1}, k = 2 -> {LongestRepeatingCharacterReplacement.CharacterReplacement(replacementInput1, 2)}");
-
-string replacementInput2 = "AABABBA";
-Console.WriteLine(
-    $"{replacementInput2}, k = 1 -> {LongestRepeatingCharacterReplacement.CharacterReplacement(replacementInput2, 1)}");
+//Console.WriteLine("Longest Repeating Character Replacement?");
+//string replacementInput1 = "ABAB";
+//Console.WriteLine(
+//    $"{replacementInput1}, k = 2 -> {LongestRepeatingCharacterReplacement.CharacterReplacement(replacementInput1, 2)}");
+//
+//string replacementInput2 = "AABABBA";
+//Console.WriteLine(
+//    $"{replacementInput2}, k = 1 -> {LongestRepeatingCharacterReplacement.CharacterReplacement(replacementInput2, 1)}");
 
 #endregion 05SlidingWindow-03LongestRepeatingCharacterReplacement [Medium]
+
+#region 05SlidingWindow-04PermutationInString [Medium]
+
+Console.WriteLine("Permutation in String?");
+string permutationS1 = "ab";
+string permutationS2 = "eidbaooo";
+Console.WriteLine(
+    $"{permutationS1} in {permutationS2} -> {PermutationInString.CheckInclusion(permutationS1, permutationS2)}");
+
+string permutationS3 = "ab";
+string permutationS4 = "eidboaoo";
+Console.WriteLine(
+    $"{permutationS3} in {permutationS4} -> {PermutationInString.CheckInclusion(permutationS3, permutationS4)}");
+
+#endregion 05SlidingWindow-04PermutationInString [Medium]
 
 Console.ReadLine();
