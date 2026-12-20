@@ -52,13 +52,19 @@ public class PermutationInString
     /// <returns><see langword="true"/> if a permutation is present; otherwise, <see langword="false"/>.</returns>
     public static bool CheckInclusionAlt(string s1, string s2)
     {
+        if (s1.Length > s2.Length) return false;
+
         var left = 0;
-        var right = left + s1.Length - 1;
-        
+        var right = s1.Length - 1;
+        var s1Counts = new Dictionary<char, int>();
+
+        foreach (var c in s1)
+            s1Counts[c] = s1Counts.GetValueOrDefault(c) + 1;
+
         while (right < s2.Length)
         {
             var sub = s2.Substring(left, s1.Length);
-            if(IsPermutation(s1, sub)) return true;
+            if (IsPermutation(s1Counts, sub, left, s1.Length)) return true;
             else
             {
                 left++;
@@ -69,24 +75,20 @@ public class PermutationInString
         return false;
     }
 
-    private static bool IsPermutation(string s1, string s2)
+    private static bool IsPermutation(
+        Dictionary<char, int> s1Counts, string s2, int start, int length)
     {
         var counts = new Dictionary<char, int>();
-        
-        if(s1.Length != s2.Length) return false;
-        
-        foreach (var s in s1)
+
+        for (var i = start; i < start + length; i++)
         {
-            counts[s] = counts.GetValueOrDefault(s) + 1; 
+            var c = s2[i];
+            counts[c] = counts.GetValueOrDefault(c) - 1;
         }
-        
-        foreach (var s in s2)
-        {
-            counts[s] = counts.GetValueOrDefault(s) - 1;
-            
-            if(counts[s] <= 0) counts.Remove(s);
-        }
-        
-        return counts.Count == 0;
+
+        foreach (var count in s1Counts.Values)
+            if (count != 0) return false;
+
+        return true;
     } 
 }
